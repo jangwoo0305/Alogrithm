@@ -1,11 +1,11 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "repository": "jangwoo0305/Alogrithm",
   "defaultBranch": "main",
   "timezone": "Asia/Seoul",
   "completionCommand": {
     "exactStandaloneText": "완료",
-    "acceptedInThread": "current Codex automation thread"
+    "acceptedInThread": "Any problem-specific conversation with a directly observed command bound to platform and problem ID"
   },
   "currentProblem": {
     "date": "2026-11-26",
@@ -594,18 +594,18 @@
     }
   ],
   "policy": {
-    "nextProblemOnlyAfterVerifiedCompletion": true,
+    "nextProblemOnlyAfterVerifiedCompletion": false,
     "oneProblemPerRun": true,
     "oneCommitPerNewProblem": true,
     "preserveExistingFilesAndHistory": true,
     "githubActionsAllowed": false,
     "paidApisAllowed": false,
     "completionAcceptance": {
-      "version": 2,
+      "version": 3,
       "required": [
         "exactStandaloneUserCompletion",
-        "currentProblemBinding",
-        "nonemptySourceOnMain"
+        "issuedProblemBindingByPlatformAndId",
+        "nonemptySolutionOnMain"
       ],
       "optional": [
         "messageAt",
@@ -615,15 +615,51 @@
       "missingMetadata": "Record null; use directly observed message order to bind the command to the current issued problem. Do not infer a timestamp.",
       "durableEvidence": "A valid problem-bound completion receipt or matching COMPLETED record with exact user completion and source evidence is sufficient; scheduled runs must not require the original message again.",
       "completedState": "COMPLETED is terminal for that problem; verify matching evidence and current nonempty source, then advance without duplicating history.",
-      "receiptWrite": "On direct completion, persist a completion-only atomic commit immediately. On scheduled issuance, advance state and create exactly one new problem in one separate atomic commit.",
+      "receiptWrite": "Record completion evidence for the bound problem without changing the latest issuance order. A daily issue is independent of completion. An extra issue requires verified completion of the latest issue.",
       "blocking": "Missing optional metadata alone must not block advancement, request repeated completion, or disable the task."
     },
-    "requireOfficialCSharpSubmission": true
+    "requireOfficialCSharpSubmission": true,
+    "extraRequiresLatestVerifiedCompletion": true,
+    "issuance": {
+      "dateZone": "Asia/Seoul",
+      "regularPerDay": 1,
+      "regularRequiresCompletion": false,
+      "extraRequiresLatestVerifiedCompletion": true,
+      "extraCommands": [
+        "한 문제 더",
+        "한 문제더"
+      ],
+      "duplicateKey": [
+        "platform",
+        "problemId"
+      ],
+      "weeklyCategoryPrompt": false,
+      "activeLevels": [
+        1,
+        2,
+        3
+      ],
+      "automaticLevelChange": false,
+      "selectionWindow": 20,
+      "levelTargetsPercent": {
+        "1": 20,
+        "2": 50,
+        "3": 30
+      },
+      "conceptTargetsPercent": {
+        "familiar": 50,
+        "weak": 25,
+        "new": 15,
+        "review": 10
+      },
+      "reviewAfterDays": 30,
+      "hideSelectionUntilCompleted": true
+    }
   },
   "workflow": {
     "lastIssuedLocalDate": "2026-11-26",
-    "category": "해시",
-    "categoryEffectiveThrough": "2026-11-29",
+    "category": null,
+    "categoryEffectiveThrough": null,
     "lastCategoryDecisionWeek": "2026-11-23",
     "categoryDecisions": [
       {
@@ -746,7 +782,9 @@
         "messageAt": null,
         "observedAt": "2026-11-24T02:34:44.685Z"
       }
-    ]
+    ],
+    "lastRegularLocalDate": "2026-11-26",
+    "issuanceMode": "mixed"
   },
   "completionReceipts": [
     {
@@ -1016,5 +1054,6 @@
       "sourceBytes": 768,
       "verifiedMainHead": "ea42b5f308945cbb47187c314a55c97f5a19a915"
     }
-  ]
+  ],
+  "pendingProblems": []
 }
