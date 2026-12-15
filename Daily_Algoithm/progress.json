@@ -8,19 +8,20 @@
     "acceptedInThread": "Any problem-specific conversation with a directly observed command bound to platform and problem ID"
   },
   "currentProblem": {
-    "date": "2026-11-26",
-    "title": "회사에 있는 사람",
-    "folder": "Daily_Algoithm/2026-11-26_회사에 있는 사람",
-    "statementPath": "Daily_Algoithm/2026-11-26_회사에 있는 사람/회사에 있는 사람.md",
-    "sourcePath": "Daily_Algoithm/2026-11-26_회사에 있는 사람/OfficePresence.cs",
-    "projectPath": "Daily_Algoithm/2026-11-26_회사에 있는 사람/OfficePresence.csproj",
+    "date": "2026-12-16",
+    "title": "소수 만들기",
+    "folder": "Daily_Algoithm/2026-12-16_소수 만들기",
+    "statementPath": "Daily_Algoithm/2026-12-16_소수 만들기/소수 만들기.md",
+    "sourcePath": "Daily_Algoithm/2026-12-16_소수 만들기/MakePrimes.cs",
+    "projectPath": "Daily_Algoithm/2026-12-16_소수 만들기/MakePrimes.csproj",
     "source": {
-      "platform": "백준",
-      "problemId": "7785",
-      "url": "https://acmicpc.net/problem/7785"
+      "platform": "프로그래머스",
+      "problemId": "12977",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12977?language=csharp"
     },
     "status": "ISSUED",
-    "issuedAt": "2026-11-26T00:00:28.240Z"
+    "issuedAt": "2026-12-15T23:57:51Z",
+    "issueType": "REGULAR"
   },
   "completedProblems": [
     {
@@ -657,7 +658,7 @@
     }
   },
   "workflow": {
-    "lastIssuedLocalDate": "2026-11-26",
+    "lastIssuedLocalDate": "2026-12-16",
     "category": null,
     "categoryEffectiveThrough": null,
     "lastCategoryDecisionWeek": "2026-11-23",
@@ -783,7 +784,7 @@
         "observedAt": "2026-11-24T02:34:44.685Z"
       }
     ],
-    "lastRegularLocalDate": "2026-11-26",
+    "lastRegularLocalDate": "2026-12-16",
     "issuanceMode": "mixed"
   },
   "completionReceipts": [
@@ -1055,5 +1056,21 @@
       "verifiedMainHead": "ea42b5f308945cbb47187c314a55c97f5a19a915"
     }
   ],
-  "pendingProblems": []
+  "pendingProblems": [
+    {
+      "date": "2026-11-26",
+      "title": "회사에 있는 사람",
+      "folder": "Daily_Algoithm/2026-11-26_회사에 있는 사람",
+      "statementPath": "Daily_Algoithm/2026-11-26_회사에 있는 사람/회사에 있는 사람.md",
+      "sourcePath": "Daily_Algoithm/2026-11-26_회사에 있는 사람/OfficePresence.cs",
+      "projectPath": "Daily_Algoithm/2026-11-26_회사에 있는 사람/OfficePresence.csproj",
+      "source": {
+        "platform": "백준",
+        "problemId": "7785",
+        "url": "https://acmicpc.net/problem/7785"
+      },
+      "status": "ISSUED",
+      "issuedAt": "2026-11-26T00:00:28.240Z"
+    }
+  ]
 }
