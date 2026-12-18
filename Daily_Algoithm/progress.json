@@ -8,21 +8,20 @@
     "acceptedInThread": "Any problem-specific conversation with a directly observed command bound to platform and problem ID"
   },
   "currentProblem": {
-    "date": "2026-12-17",
-    "title": "카펫",
-    "folder": "Daily_Algoithm/2026-12-17_카펫",
-    "statementPath": "Daily_Algoithm/2026-12-17_카펫/카펫.md",
-    "sourcePath": "Daily_Algoithm/2026-12-17_카펫/Carpet.cs",
-    "projectPath": "Daily_Algoithm/2026-12-17_카펫/Carpet.csproj",
+    "date": "2026-12-18",
+    "title": "종이 자르기",
+    "folder": "Daily_Algoithm/2026-12-18_종이 자르기",
+    "statementPath": "Daily_Algoithm/2026-12-18_종이 자르기/종이 자르기.md",
+    "sourcePath": "Daily_Algoithm/2026-12-18_종이 자르기/PaperCutting.cs",
+    "projectPath": "Daily_Algoithm/2026-12-18_종이 자르기/PaperCutting.csproj",
     "source": {
       "platform": "프로그래머스",
-      "problemId": "42842",
-      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/42842?language=csharp"
+      "problemId": "120922",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/120922?language=csharp"
     },
-    "status": "COMPLETED",
-    "issuedAt": "2026-12-16T23:58:43Z",
-    "issueType": "REGULAR",
-    "completedDate": "2026-12-17"
+    "status": "ISSUED",
+    "issuedAt": "2026-12-18T00:04:09Z",
+    "issueType": "REGULAR"
   },
   "completedProblems": [
     {
@@ -745,7 +744,7 @@
     }
   },
   "workflow": {
-    "lastIssuedLocalDate": "2026-12-17",
+    "lastIssuedLocalDate": "2026-12-18",
     "category": null,
     "categoryEffectiveThrough": null,
     "lastCategoryDecisionWeek": "2026-11-23",
@@ -871,7 +870,7 @@
         "observedAt": "2026-11-24T02:34:44.685Z"
       }
     ],
-    "lastRegularLocalDate": "2026-12-17",
+    "lastRegularLocalDate": "2026-12-18",
     "issuanceMode": "mixed"
   },
   "completionReceipts": [
