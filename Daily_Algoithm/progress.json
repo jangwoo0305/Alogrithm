@@ -8,46 +8,20 @@
     "acceptedInThread": "Any problem-specific conversation with a directly observed command bound to platform and problem ID"
   },
   "currentProblem": {
-    "date": "2026-12-18",
-    "title": "종이 자르기",
-    "folder": "Daily_Algoithm/2026-12-18_종이 자르기",
-    "statementPath": "Daily_Algoithm/2026-12-18_종이 자르기/종이 자르기.md",
-    "sourcePath": "Daily_Algoithm/2026-12-18_종이 자르기/PaperCutting.cs",
-    "projectPath": "Daily_Algoithm/2026-12-18_종이 자르기/PaperCutting.csproj",
+    "date": "2026-12-19",
+    "title": "JadenCase 문자열 만들기",
+    "folder": "Daily_Algoithm/2026-12-19_JadenCase 문자열 만들기",
+    "statementPath": "Daily_Algoithm/2026-12-19_JadenCase 문자열 만들기/JadenCase 문자열 만들기.md",
+    "sourcePath": "Daily_Algoithm/2026-12-19_JadenCase 문자열 만들기/JadenCase.cs",
+    "projectPath": "Daily_Algoithm/2026-12-19_JadenCase 문자열 만들기/JadenCase.csproj",
     "source": {
       "platform": "프로그래머스",
-      "problemId": "120922",
-      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/120922?language=csharp"
+      "problemId": "12951",
+      "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12951?language=csharp"
     },
-    "status": "COMPLETED",
-    "issuedAt": "2026-12-18T00:04:09Z",
-    "issueType": "REGULAR",
-    "completedDate": "2026-12-18",
-    "completion": {
-      "policyVersion": 3,
-      "problemId": "120922",
-      "platform": "프로그래머스",
-      "sourcePath": "Daily_Algoithm/2026-12-18_종이 자르기/PaperCutting.cs",
-      "verification": "DIRECT_USER_MESSAGE_AND_NONEMPTY_SOURCE",
-      "messageRole": "user",
-      "messageText": "완료",
-      "messageId": null,
-      "messageAt": null,
-      "conversationId": null,
-      "messageOrderEvidence": "프로그래머스 120922 대화에서 단독 완료 메시지를 확인하고 승인된 풀이를 Push한 뒤 main에서 확인함.",
-      "observedAt": "2026-12-18T08:53:09.566Z",
-      "completedDate": "2026-12-18",
-      "sourceBlobSha": "f1099820da5b54489ea799f6e5ad201425776028",
-      "sourceBytes": 358,
-      "verifiedMainHead": "d7a7126bfc976368214e997c5a91797e30da1640"
-    },
-    "reviewPath": "Daily_Algoithm/2026-12-18_종이 자르기/Review.md",
-    "reviewed": true,
-    "learning": [
-      "가위질 한 번당 조각 수가 1개 증가하는 규칙",
-      "Main에서 인스턴스 메서드 호출과 반환값 출력"
-    ],
-    "improvement": "처음 한 조각을 빼는 이유를 설명하고 1 × 1 경계값 확인하기"
+    "status": "ISSUED",
+    "issuedAt": "2026-12-18T23:57:21Z",
+    "issueType": "REGULAR"
   },
   "completedProblems": [
     {
@@ -812,7 +786,7 @@
     }
   },
   "workflow": {
-    "lastIssuedLocalDate": "2026-12-18",
+    "lastIssuedLocalDate": "2026-12-19",
     "category": null,
     "categoryEffectiveThrough": null,
     "lastCategoryDecisionWeek": "2026-11-23",
@@ -938,7 +912,7 @@
         "observedAt": "2026-11-24T02:34:44.685Z"
       }
     ],
-    "lastRegularLocalDate": "2026-12-18",
+    "lastRegularLocalDate": "2026-12-19",
     "issuanceMode": "mixed"
   },
   "completionReceipts": [
