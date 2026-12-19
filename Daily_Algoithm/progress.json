@@ -19,9 +19,35 @@
       "problemId": "12951",
       "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12951?language=csharp"
     },
-    "status": "ISSUED",
+    "status": "COMPLETED",
     "issuedAt": "2026-12-18T23:57:21Z",
-    "issueType": "REGULAR"
+    "issueType": "REGULAR",
+    "completedDate": "2026-12-19",
+    "completion": {
+      "policyVersion": 3,
+      "problemId": "12951",
+      "platform": "프로그래머스",
+      "sourcePath": "Daily_Algoithm/2026-12-19_JadenCase 문자열 만들기/JadenCase.cs",
+      "verification": "DIRECT_USER_MESSAGE_AND_NONEMPTY_SOURCE",
+      "messageRole": "user",
+      "messageText": "완료",
+      "messageId": null,
+      "messageAt": null,
+      "conversationId": null,
+      "messageOrderEvidence": "프로그래머스 12951 대화에서 단독 완료 메시지를 확인하고 세 항목 회고 저장 후 사용자 Push 안내에 따라 main의 실제 풀이와 리뷰를 확인함.",
+      "observedAt": "2026-12-19T06:46:21.373Z",
+      "completedDate": "2026-12-19",
+      "sourceBlobSha": "8f5728bfdbc6b2ec3b9a80b7d100c51129422cc3",
+      "sourceBytes": 938,
+      "verifiedMainHead": "0731da5cffc82bccc11c6ba0a0c8d3f4e8c763e4"
+    },
+    "reviewPath": "Daily_Algoithm/2026-12-19_JadenCase 문자열 만들기/Review.md",
+    "reviewed": true,
+    "learning": [
+      "ToUpper(), ToLower(), ToList() 사용법",
+      "마지막 원소를 제외하고 공백을 추가하는 조건"
+    ],
+    "improvement": "다양한 C# 함수를 직접 사용해 보고 다른 풀이에서 모르는 내용을 공부하기"
   },
   "completedProblems": [
     {
@@ -720,6 +746,48 @@
         "Main에서 인스턴스 메서드 호출과 반환값 출력"
       ],
       "improvement": "처음 한 조각을 빼는 이유를 설명하고 1 × 1 경계값 확인하기"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "JadenCase 문자열 만들기",
+      "folder": "Daily_Algoithm/2026-12-19_JadenCase 문자열 만들기",
+      "statementPath": "Daily_Algoithm/2026-12-19_JadenCase 문자열 만들기/JadenCase 문자열 만들기.md",
+      "sourcePath": "Daily_Algoithm/2026-12-19_JadenCase 문자열 만들기/JadenCase.cs",
+      "projectPath": "Daily_Algoithm/2026-12-19_JadenCase 문자열 만들기/JadenCase.csproj",
+      "source": {
+        "platform": "프로그래머스",
+        "problemId": "12951",
+        "url": "https://school.programmers.co.kr/learn/courses/30/lessons/12951?language=csharp"
+      },
+      "status": "COMPLETED",
+      "issuedAt": "2026-12-18T23:57:21Z",
+      "issueType": "REGULAR",
+      "completedDate": "2026-12-19",
+      "completion": {
+        "policyVersion": 3,
+        "problemId": "12951",
+        "platform": "프로그래머스",
+        "sourcePath": "Daily_Algoithm/2026-12-19_JadenCase 문자열 만들기/JadenCase.cs",
+        "verification": "DIRECT_USER_MESSAGE_AND_NONEMPTY_SOURCE",
+        "messageRole": "user",
+        "messageText": "완료",
+        "messageId": null,
+        "messageAt": null,
+        "conversationId": null,
+        "messageOrderEvidence": "프로그래머스 12951 대화에서 단독 완료 메시지를 확인하고 세 항목 회고 저장 후 사용자 Push 안내에 따라 main의 실제 풀이와 리뷰를 확인함.",
+        "observedAt": "2026-12-19T06:46:21.373Z",
+        "completedDate": "2026-12-19",
+        "sourceBlobSha": "8f5728bfdbc6b2ec3b9a80b7d100c51129422cc3",
+        "sourceBytes": 938,
+        "verifiedMainHead": "0731da5cffc82bccc11c6ba0a0c8d3f4e8c763e4"
+      },
+      "reviewPath": "Daily_Algoithm/2026-12-19_JadenCase 문자열 만들기/Review.md",
+      "reviewed": true,
+      "learning": [
+        "ToUpper(), ToLower(), ToList() 사용법",
+        "마지막 원소를 제외하고 공백을 추가하는 조건"
+      ],
+      "improvement": "다양한 C# 함수를 직접 사용해 보고 다른 풀이에서 모르는 내용을 공부하기"
     }
   ],
   "policy": {
@@ -1236,6 +1304,24 @@
       "sourceBlobSha": "f1099820da5b54489ea799f6e5ad201425776028",
       "sourceBytes": 358,
       "verifiedMainHead": "d7a7126bfc976368214e997c5a91797e30da1640"
+    },
+    {
+      "policyVersion": 3,
+      "problemId": "12951",
+      "platform": "프로그래머스",
+      "sourcePath": "Daily_Algoithm/2026-12-19_JadenCase 문자열 만들기/JadenCase.cs",
+      "verification": "DIRECT_USER_MESSAGE_AND_NONEMPTY_SOURCE",
+      "messageRole": "user",
+      "messageText": "완료",
+      "messageId": null,
+      "messageAt": null,
+      "conversationId": null,
+      "messageOrderEvidence": "프로그래머스 12951 대화에서 단독 완료 메시지를 확인하고 세 항목 회고 저장 후 사용자 Push 안내에 따라 main의 실제 풀이와 리뷰를 확인함.",
+      "observedAt": "2026-12-19T06:46:21.373Z",
+      "completedDate": "2026-12-19",
+      "sourceBlobSha": "8f5728bfdbc6b2ec3b9a80b7d100c51129422cc3",
+      "sourceBytes": 938,
+      "verifiedMainHead": "0731da5cffc82bccc11c6ba0a0c8d3f4e8c763e4"
     }
   ],
   "pendingProblems": [
